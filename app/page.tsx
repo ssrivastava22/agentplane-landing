@@ -85,7 +85,7 @@ export default function Home() {
               <h2 className="text-lg font-semibold tracking-tight text-zinc-100">
                 Multi-agent systems are powerful, but messy to run
               </h2>
-              <p className="text-sm text-zinc-400">
+              <p className="text-base text-zinc-300">
                 Today&apos;s teams stitch together agents, tools, and frameworks with
                 ad-hoc glue code that doesn&apos;t scale.
               </p>
